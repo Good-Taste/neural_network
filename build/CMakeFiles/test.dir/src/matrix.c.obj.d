@@ -1,0 +1,30 @@
+CMakeFiles/test.dir/src/matrix.c.obj: \
+ D:\C_program\Deep_Learning\src\matrix.c \
+ D:/C_program/Deep_Learning/include/matrix.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/stdio.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/crtdefs.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/_mingw.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/_mingw_secapi.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/vadefs.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/sdks/_mingw_directx.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/_mingw_print_push.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/_mingw_off_t.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/swprintf.inl \
+ D:/C/mingw64/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/_mingw_print_pop.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/stdlib.h \
+ D:/C/mingw64/lib/gcc/x86_64-w64-mingw32/8.1.0/include-fixed/limits.h \
+ D:/C/mingw64/lib/gcc/x86_64-w64-mingw32/8.1.0/include-fixed/syslimits.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/limits.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/malloc.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/string.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/sec_api/string_s.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/time.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/_timeval.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/sys/timeb.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/sec_api/sys/timeb_s.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/pthread_time.h \
+ D:/C/mingw64/x86_64-w64-mingw32/include/math.h

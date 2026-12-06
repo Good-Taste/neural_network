@@ -1,0 +1,26 @@
+[
+{
+  "directory": "D:/C_program/Deep_Learning/build",
+  "command": "D:\\C\\mingw64\\bin\\gcc.exe  @CMakeFiles/test.dir/includes_C.rsp -g -o CMakeFiles\\test.dir\\src\\main.c.obj -c D:\\C_program\\Deep_Learning\\src\\main.c",
+  "file": "D:/C_program/Deep_Learning/src/main.c",
+  "output": "CMakeFiles/test.dir/src/main.c.obj"
+},
+{
+  "directory": "D:/C_program/Deep_Learning/build",
+  "command": "D:\\C\\mingw64\\bin\\gcc.exe  @CMakeFiles/test.dir/includes_C.rsp -g -o CMakeFiles\\test.dir\\src\\matrix.c.obj -c D:\\C_program\\Deep_Learning\\src\\matrix.c",
+  "file": "D:/C_program/Deep_Learning/src/matrix.c",
+  "output": "CMakeFiles/test.dir/src/matrix.c.obj"
+},
+{
+  "directory": "D:/C_program/Deep_Learning/build",
+  "command": "D:\\C\\mingw64\\bin\\gcc.exe  @CMakeFiles/test.dir/includes_C.rsp -g -o CMakeFiles\\test.dir\\src\\netTool.c.obj -c D:\\C_program\\Deep_Learning\\src\\netTool.c",
+  "file": "D:/C_program/Deep_Learning/src/netTool.c",
+  "output": "CMakeFiles/test.dir/src/netTool.c.obj"
+},
+{
+  "directory": "D:/C_program/Deep_Learning/build",
+  "command": "D:\\C\\mingw64\\bin\\gcc.exe  @CMakeFiles/test.dir/includes_C.rsp -g -o CMakeFiles\\test.dir\\src\\ioTool.c.obj -c D:\\C_program\\Deep_Learning\\src\\ioTool.c",
+  "file": "D:/C_program/Deep_Learning/src/ioTool.c",
+  "output": "CMakeFiles/test.dir/src/ioTool.c.obj"
+}
+]
